@@ -17,10 +17,10 @@
 각 성분에 `scipy.interpolate.UnivariateSpline`을 사용합니다. 차수는 3, 관측 가중치는 동일하며 평활화 설정은 다음과 같습니다.
 
 $$
-s=0.5n\operatorname{var}(y).
+s=0.5n\mathrm{var}(y).
 $$
 
-분산은 `ddof=0`으로 계산하므로 $n\operatorname{var}(y)=\sum_i(y_i-\bar y)^2$입니다. 이 설정은 잔차제곱합의 허용 범위를 정합니다. 잔차제곱합을 전체 제곱합의 정확히 절반으로 만드는 조건은 아닙니다.
+분산은 `ddof=0`으로 계산하므로 $n\mathrm{var}(y)=\sum_i(y_i-\bar y)^2$입니다. 이 설정은 잔차제곱합의 허용 범위를 정합니다. 잔차제곱합을 전체 제곱합의 정확히 절반으로 만드는 조건은 아닙니다.
 
 FITPACK은 제한된 스플라인으로 시작하고 잔차 조건을 충족하는 데 필요하면 knot를 추가합니다. 내부 knot가 없으면 관측 범위 전체에 적합한 단일 3차 다항식입니다. 다른 입력에서는 같은 설정으로도 내부 knot가 생길 수 있습니다. 따라서 공개 API의 방법 이름은 `fitpack`이며, 진단표에 실제 내부 knot 수를 기록합니다. 모든 토이 또는 사용자 입력이 global cubic으로 적합된다고 가정하지 않습니다.
 
@@ -38,7 +38,7 @@ $$
 평활화 파라미터는 다음 조건을 만족하도록 선택합니다.
 
 $$
-\operatorname{tr}(S_\lambda)=4.
+\mathrm{tr}(S_\lambda)=4.
 $$
 
 $S_\lambda$는 관측값을 관측 시점의 적합값으로 변환하는 평활 행렬입니다. 단위행렬의 각 열을 평활화하여 trace를 계산하며, 로그 척도에서 근 찾기를 수행해 λ를 구합니다.
@@ -84,9 +84,9 @@ $\mathbf v(t)=\mathbf r'(t)$로 둡니다. 앞뒤 평가 시점의 속도가 모
 
 $$
 \theta(t)=\frac{180}{\pi}\arccos\left[
-\operatorname{clip}\left(
+\mathrm{clip}\left(
 \frac{\mathbf v(t-h)}{\|\mathbf v(t-h)\|}
-\mathbin{\cdot}
+\cdot
 \frac{\mathbf v(t+h)}{\|\mathbf v(t+h)\|},-1,1\right)
 \right].
 $$
