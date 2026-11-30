@@ -1,5 +1,3 @@
-# TEMPLATE: replace the author, date, and repository fields before renaming
-# this file to CITATION.cff. No DOI has been assigned by this package.
 cff-version: 1.2.0
 message: "If you use this software, please cite the released software version."
 type: software
@@ -12,8 +10,7 @@ authors:
   - family-names: "Chung"
     given-names: "Sun Woo"
     affiliation: "Chonnam National University"
-date-released: "YYYY-MM-DD"
-repository-code: "https://github.com/OWNER/REPOSITORY"
+repository-code: "https://github.com/ssuno2576-oss/sugar-trajectory-toy"
 keywords:
   - multivariate trajectory
   - sugar composition
