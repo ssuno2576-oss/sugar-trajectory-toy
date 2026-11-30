@@ -8,7 +8,7 @@ python examples/quickstart.py --scenario transition --output transition_output
 python examples/quickstart.py --scenario constant_direction --noise 0 --output straight_output
 ```
 
-첫 번째 명령은 방향 변화가 있는 합성 데이터 예제를 실행합니다. 두 번째 명령은 평균 궤적의 방향이 일정한 예제를 잡음 없이 실행합니다. 출력 폴더는 `--output`으로 지정할 수 있습니다.
+첫 번째 명령은 기본 `sugar_like` 예제를, 두 번째 명령은 `transition` 예제를 실행합니다. 세 번째 명령은 평균 궤적의 방향이 일정한 `constant_direction` 예제를 잡음 없이 실행합니다. 출력 폴더는 `--output`으로 지정할 수 있습니다.
 
 `edit_figures.ipynb`에서는 반환된 Matplotlib 객체를 사용하여 라벨, 범례 및 패널 위치를 개별적으로 수정합니다. 패키지를 설치한 후에는 어느 폴더에서든 노트북 셀을 실행할 수 있습니다.
 
