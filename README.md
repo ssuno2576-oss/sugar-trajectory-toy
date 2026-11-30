@@ -78,8 +78,9 @@ print(result.summary_frame())
 
 - A returned peak does not establish a physiological transition.
 - The centroid is a computed summary within the specified fitting and detection rules.
+- The reference (FITPACK) centroid is a representation-specific summary. For trajectories whose shape or timing differs from smooth logistic curves it may be displaced relative to the analytic directional feature, so report it together with the curve representation.
 - Other scenarios are available: `--scenario transition` and `--scenario constant_direction` (a straight-line control).
 
 ## License and citation
 
-MIT License (see `LICENSE`). `CITATION.cff.example` is a template; no DOI has been assigned.
+MIT License (see `LICENSE`). Citation metadata is in `CITATION.cff`; no DOI has been assigned.
