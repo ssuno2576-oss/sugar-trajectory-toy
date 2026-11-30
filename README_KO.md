@@ -1,4 +1,4 @@
-# 당 공동 궤적 분석 토이 패키지 — 한글 검토본
+# 당 공동 궤적 분석 토이 패키지 — 한글 안내
 
 합성 당 데이터로 곡선 적합부터 W2 구간과 가중중심까지 실행하는 예제입니다. 확정한 계산 절차를 함수와 명령행 도구로 정리했습니다. **실제 과원 데이터·논문 원고·경험적 나무 잔차는 포함하지 않습니다.**
 
@@ -136,4 +136,4 @@ python -m unittest discover -s tests -v
 
 로컬 검증 환경은 Linux, Python 3.12 및 `requirements-repro.txt`의 라이브러리 버전입니다. GitHub Actions 설정(Linux·Windows)에서도 같은 검사가 통과했습니다. 이 검사는 구현이 작동하는지를 확인하는 것이며, 생리적 전환 시점의 정확성을 입증하는 것은 아닙니다.
 
-저자명, 실제 저장소 URL과 라이선스는 임의로 지정하지 않았습니다. 선택용 `docs/templates/LICENSE-MIT.txt.template` 및 `CITATION.cff.example`을 준비했습니다. 최종 공개 메타데이터를 채우는 방법은 [라이선스·인용 안내](docs/license_and_citation.md)를 참조하세요.
+라이선스는 MIT이며(`LICENSE`), 인용 정보는 `CITATION.cff`에 있습니다. DOI는 지정하지 않았습니다.
