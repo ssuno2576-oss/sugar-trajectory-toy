@@ -6,8 +6,12 @@ type: software
 title: "Sugar trajectory toy package"
 version: 0.1.0
 authors:
-  - family-names: "REPLACE_WITH_FAMILY_NAME"
-    given-names: "REPLACE_WITH_GIVEN_NAMES"
+  - family-names: "Kim"
+    given-names: "Sun-Ho"
+    affiliation: "Chonnam National University"
+  - family-names: "Chung"
+    given-names: "Sun Woo"
+    affiliation: "Chonnam National University"
 date-released: "YYYY-MM-DD"
 repository-code: "https://github.com/OWNER/REPOSITORY"
 keywords:
