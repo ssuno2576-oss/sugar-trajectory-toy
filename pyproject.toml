@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sugar-trajectory-toy"
+version = "0.1.0"
+description = "Synthetic demonstration of joint sugar trajectories and angle-weighted transition centroids"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["trajectory", "phenotyping", "spline", "centroid", "synthetic-data"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.17,<2",
+    "pandas>=2.2,<3",
+    "matplotlib>=3.9,<4",
+]
+
+[project.optional-dependencies]
+dev = ["build>=1.2", "pytest>=8"]
+notebook = ["jupyterlab>=4", "ipykernel>=6"]
+
+[project.scripts]
+sugar-trajectory = "sugar_trajectory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

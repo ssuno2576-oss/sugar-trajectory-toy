@@ -1,0 +1,18 @@
+# TEMPLATE: replace the author, date, and repository fields before renaming
+# this file to CITATION.cff. No DOI has been assigned by this package.
+cff-version: 1.2.0
+message: "If you use this software, please cite the released software version."
+type: software
+title: "Sugar trajectory toy package"
+version: 0.1.0
+authors:
+  - family-names: "REPLACE_WITH_FAMILY_NAME"
+    given-names: "REPLACE_WITH_GIVEN_NAMES"
+date-released: "YYYY-MM-DD"
+repository-code: "https://github.com/OWNER/REPOSITORY"
+keywords:
+  - multivariate trajectory
+  - sugar composition
+  - directional angle
+  - weighted centroid
+  - synthetic data

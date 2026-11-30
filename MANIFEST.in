@@ -1,0 +1,8 @@
+include README.md README_KO.md CHANGELOG.md requirements-repro.txt
+include CITATION.cff.example
+recursive-include docs *.md *.png *.svg *.pdf *.json *.csv
+recursive-include docs/templates *.template
+recursive-include examples *.py *.ipynb *.md *.csv *.json
+recursive-include tests *.py *.json
+global-exclude __pycache__ *.py[cod]
+include LICENSE
