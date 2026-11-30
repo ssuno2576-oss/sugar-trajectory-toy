@@ -2,9 +2,9 @@
 
 합성 당 데이터로 곡선 적합부터 W2 구간과 가중중심까지 실행하는 예제입니다. 확정한 계산 절차를 함수와 명령행 도구로 정리했습니다. **실제 과원 데이터·논문 원고·경험적 나무 잔차는 포함하지 않습니다.**
 
-**이번 자료는 한글 검토본입니다.** 사용 흐름·설명·그림을 먼저 검토하고 승인한 뒤, 확정한 내용으로 영문 공개본을 준비합니다.
+이 문서는 한국어 안내이며, 저장소 첫 화면의 `README.md`에 영문 요약이 있습니다.
 
-계산 정의는 [docs/method.md](docs/method.md), 검토 후 GitHub 업로드 순서는 [docs/github_upload_KO.md](docs/github_upload_KO.md)에 있습니다. 저장소 첫 화면의 [README.md](README.md)도 같은 한글 안내입니다.
+계산 정의는 [docs/method.md](docs/method.md), 검토 후 GitHub 업로드 순서는 [docs/github_upload_KO.md](docs/github_upload_KO.md)에 있습니다. 저장소 첫 화면의 [README.md](README.md)는 영문 요약 안내입니다.
 
 ## 1. 바로 실행하기
 
@@ -120,7 +120,7 @@ sugar-trajectory analyze my_sugars.csv --group-col Year --replicate-col Tree_ID 
 
 - **Peak:** 방향각 프로파일의 선택된 내부 최대점입니다. 개별 당 농도의 최대점이나 변곡점과 다릅니다.
 - **Onset/end:** 반높이 연결 구간의 계산 경계입니다. 생리적 시작일·종료일을 검증한 값은 아닙니다.
-- **Centroid:** 그 구간 안에서 방향각을 가중치로 계산한 평균 날짜입니다.
+- **Centroid의 해석:** 기준(FITPACK) 중심점은 곡선 표현에 따라 달라지는 요약값입니다. 곡선 모양이나 시기가 매끄러운 로지스틱과 다르면 해석적 방향 특징과 어긋날 수 있으므로, 곡선 표현과 함께 보고하세요.
 - **Boundary flag:** 탐색 범위에 닿아 구간 경계가 제한되었는지 표시합니다.
 - **Unresolved:** 내부 피크를 찾지 못한 경우입니다. 검출 실패를 누락하지 말고 분모에 포함해야 합니다.
 
@@ -134,6 +134,6 @@ python -m unittest discover -s tests -v
 
 검사는 두 적합·두 검출 지표의 합성 기준값 일치, EDF trace, 내부 knot가 없는 3차 적합, 미해결 프로파일, 연결 구간·경계 표시, 단위 변경, 입력 오류를 확인합니다. CLI에는 반복 실행과 CSV 열 대응 검사도 있습니다.
 
-로컬 검증 환경은 Linux, Python 3.12 및 `requirements-repro.txt`의 라이브러리 버전입니다. GitHub에 올리면 포함한 Actions 설정으로 추가 검사할 수 있습니다. 설정한 실행 행렬이 실제 GitHub 또는 다른 운영체제에서 이미 통과했다는 뜻은 아닙니다.
+로컬 검증 환경은 Linux, Python 3.12 및 `requirements-repro.txt`의 라이브러리 버전입니다. GitHub Actions 설정(Linux·Windows)에서도 같은 검사가 통과했습니다. 이 검사는 구현이 작동하는지를 확인하는 것이며, 생리적 전환 시점의 정확성을 입증하는 것은 아닙니다.
 
 저자명, 실제 저장소 URL과 라이선스는 임의로 지정하지 않았습니다. 선택용 `docs/templates/LICENSE-MIT.txt.template` 및 `CITATION.cff.example`을 준비했습니다. 최종 공개 메타데이터를 채우는 방법은 [라이선스·인용 안내](docs/license_and_citation.md)를 참조하세요.
