@@ -64,6 +64,21 @@ Curvature 결과는 보조 출력으로 함께 확인할 수 있습니다. 피�
 
 GCV는 이 최소 예제에서 제외했습니다. EDF 4를 GCV 결과로 취급하지 않습니다. 적합·정규화·각도·구간 추출의 기본 설정은 두 방법에서 같은 규칙으로 비교합니다.
 
+### 세 시나리오 비교
+
+저장소의 **Actions** 탭에서 **Run scenarios**를 실행하거나, 로컬에서 다음을 실행합니다.
+
+```bash
+sugar-trajectory demo --scenario sugar_like --out outputs/sugar_like --seed 42
+sugar-trajectory demo --scenario transition --out outputs/transition --seed 42
+sugar-trajectory demo --scenario constant_direction --noise 0 --out outputs/constant_direction --seed 42
+python examples/compare_scenarios.py outputs --out outputs/compare_3scenarios.png
+```
+
+![세 시나리오 비교](docs/assets/compare_3scenarios.png)
+
+두 방법의 중심 차이는 `sugar_like`에서 약 30일, `transition`에서 약 10일입니다. 방향 변화가 없는 `constant_direction`에서는 각도가 약 0°라서 중심이 의미 없습니다. 중심은 피크 높이와 함께 읽어야 합니다. 합성 데이터(임의 단위)이며 설명용입니다. 방법의 검증이 아닙니다.
+
 ## 4. Python에서 사용하기
 
 ```python
