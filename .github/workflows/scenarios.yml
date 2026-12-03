@@ -23,7 +23,7 @@ jobs:
           sugar-trajectory demo --scenario transition --out outputs/transition --seed 42
           sugar-trajectory demo --scenario constant_direction --noise 0 --out outputs/constant_direction --seed 42
       - name: Compare scenarios figure
-        run: python examples/compare_scenarios.py outputs --out outputs/compare_3scenarios.png    
+        run: python examples/compare_scenarios.py outputs --out outputs/compare_3scenarios.png
       - name: Upload results
         uses: actions/upload-artifact@v4
         with:
