@@ -54,6 +54,21 @@ Unresolved profiles stay unresolved; they are never replaced by a boundary value
 
 In the demo the two representations return different centroids for the same data. That difference is the point of showing both: a centroid is conditional on the curve representation and should be reported together with it. GCV is not included.
 
+## Compare the three demo scenarios
+
+Run the **Run scenarios** workflow (Actions tab), or locally:
+
+```bash
+sugar-trajectory demo --scenario sugar_like --out outputs/sugar_like --seed 42
+sugar-trajectory demo --scenario transition --out outputs/transition --seed 42
+sugar-trajectory demo --scenario constant_direction --noise 0 --out outputs/constant_direction --seed 42
+python examples/compare_scenarios.py outputs --out outputs/compare_3scenarios.png
+```
+
+![Three-scenario comparison](docs/assets/compare_3scenarios.png)
+
+The two methods' centroids differ by about 30 d (`sugar_like`) and about 10 d (`transition`). With no directional change (`constant_direction`) the angle is about 0° and the centroid is meaningless. Read the peak height together with the centroid. Synthetic data in arbitrary units; illustrative only, not a validation.
+
 ## Using your own CSV
 
 ```bash
