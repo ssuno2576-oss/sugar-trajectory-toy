@@ -10,6 +10,8 @@ python examples/quickstart.py --scenario constant_direction --noise 0 --output s
 
 첫 번째 명령은 기본 `sugar_like` 예제를, 두 번째 명령은 `transition` 예제를 실행합니다. 세 번째 명령은 평균 궤적의 방향이 일정한 `constant_direction` 예제를 잡음 없이 실행합니다. 출력 폴더는 `--output`으로 지정할 수 있습니다.
 
+세 시나리오의 결과를 `outputs/sugar_like`, `outputs/transition`, `outputs/constant_direction` 폴더에 각각 저장한 뒤 `python examples/compare_scenarios.py outputs --out outputs/compare_3scenarios.png`를 실행하면 세 결과를 한 장으로 비교하는 그림이 만들어집니다. 세 폴더를 한 번에 만드는 명령은 루트 README의 "Compare the three demo scenarios" 절을 참고하세요. 합성 자료이며 검증이 아닙니다.
+
 `edit_figures.ipynb`에서는 반환된 Matplotlib 객체를 사용하여 라벨, 범례 및 패널 위치를 개별적으로 수정합니다. 패키지를 설치한 후에는 어느 폴더에서든 노트북 셀을 실행할 수 있습니다.
 
 모든 예제는 자체적으로 데이터를 생성합니다. 농도는 임의 단위이며, 시즌과 반복 번호도 합성 식별자입니다. 6시즌·5반복 구조는 입력 형식의 예시이며, 논문 원자료나 논문의 시뮬레이션 결과를 재현하지 않습니다.
