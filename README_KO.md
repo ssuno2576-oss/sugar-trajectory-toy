@@ -150,6 +150,6 @@ python -m unittest discover -s tests -v
 
 검사는 두 적합·두 검출 지표의 합성 기준값 일치, EDF trace, 내부 knot가 없는 3차 적합, 미해결 프로파일, 연결 구간·경계 표시, 단위 변경, 입력 오류를 확인합니다. CLI에는 반복 실행과 CSV 열 대응 검사도 있습니다.
 
-로컬 검증 환경은 Linux, Python 3.12 및 `requirements-repro.txt`의 라이브러리 버전입니다. GitHub Actions 설정(Linux·Windows)에서도 같은 검사가 통과했습니다. 이 검사는 구현이 작동하는지를 확인하는 것이며, 생리적 전환 시점의 정확성을 입증하는 것은 아닙니다.
+로컬 검증 환경은 Linux, Python 3.12 및 `requirements-repro.txt`의 라이브러리 버전입니다. GitHub Actions는 Linux와 Windows에서 같은 검사를 실행하도록 구성했습니다. 이 검사는 구현이 작동하는지를 확인하는 것이며, 생리적 전환 시점의 정확성을 입증하는 것은 아닙니다.
 
 라이선스는 MIT이며(`LICENSE`), 인용 정보는 `CITATION.cff`에 있습니다. DOI는 지정하지 않았습니다.
