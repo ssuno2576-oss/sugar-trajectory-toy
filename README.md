@@ -39,11 +39,10 @@ For pinned library versions used for the numerical checks: `python -m pip instal
 1. Fit each sugar's concentration curve.
 2. Min–max normalize each fitted curve over 35–175 DAFB.
 3. Take the four-component velocity vector.
-4. Compute the angle between unit velocity vectors at t − w and t + w.
-5. Select an interior peak inside the W1 or W2 search range.
+4. Compute the angle between unit velocity vectors approximately 2.10 d before and after each focal date.5. Select an interior peak inside the W1 or W2 search range.
 6. Extract the contiguous interval at or above 50% of the peak height and its angle-weighted centroid.
 
-Unresolved profiles stay unresolved; they are never replaced by a boundary value. Intervals touching a search limit are flagged (`*` in the figure).
+Detector profiles in this demo follow the supplementary diagnostic implementation (40–175 DAFB); the main annual-profile routine evaluates 35–175 DAFB. Both use 35–175 DAFB for normalization. Unresolved profiles stay unresolved; they are never replaced by a boundary value. Intervals touching a search limit are flagged (`*` in the figure).
 
 ## Two curve representations
 
