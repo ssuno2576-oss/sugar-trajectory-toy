@@ -33,7 +33,7 @@ git remote add origin https://github.com/<OWNER>/<REPOSITORY>.git
 git push -u origin main
 ```
 
-Git이 작성자 설정을 요청하면 본인의 이름과 공개에 사용할 이메일을 설정합니다. 계정 인증은 GitHub의 안내에 따라 진행합니다. 패키지에는 인증 정보나 특정 계정 URL을 넣지 않았습니다.
+Git이 작성자 설정을 요청하면 본인의 이름과 공개에 사용할 이메일을 설정합니다. 계정 인증은 GitHub의 안내에 따라 진행합니다. 패키지에는 인증 정보를 넣지 않았습니다.
 
 ## 3B. 웹에서 올리기
 
