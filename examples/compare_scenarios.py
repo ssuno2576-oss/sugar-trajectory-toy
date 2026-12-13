@@ -77,7 +77,7 @@ def make_figure(outputs: Path, out: Path) -> Path:
         a2.set_ylabel("Angle, common y-axis 0–10°")
         if scen == "constant_direction":
             a2.plot([100, 175], [0, 0], color="#555", lw=1)
-            a2.text(0.5, 0.5, "≈ 0°\n(max 1.5e-6°)\nno directional change",
+            a2.text(0.5, 0.5, f"≈ 0°\n(max {mx:.2g}°)\nno directional change",
                     transform=a2.transAxes, ha="center", va="center",
                     fontsize=13, color="#555")
         a = ax[3, j]
